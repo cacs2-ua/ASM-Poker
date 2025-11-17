@@ -1,0 +1,21 @@
+1-. PettingZoo + RLlib/SB3/RLCard
+
+2-. Mesa
+
+
+GAMA
+
+JADE (Java)
+
+SPADE (Python)
+ 
+ 
+PokerRL/OpenSpiel
+
+Jason
+
+OpenSpiel
+
+NetLogo
+
+PokerRL
